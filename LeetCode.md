@@ -320,4 +320,5 @@
 | 20261125       | (Easy)     | 1346. Check If N and Its Double Exist                                      |
 | 20261128       | (Easy)     | 1351. Count Negative Numbers in a Sorted Matrix                            |
 | 20261129       | (Easy)     | 1356. Sort Integers by Bit Count                                           |
+| 20261130       | (Easy)     | 1360. Number of Days Between Two Dates                                     |
 
