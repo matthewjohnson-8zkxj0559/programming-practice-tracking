@@ -321,4 +321,5 @@
 | 20261128       | (Easy)     | 1351. Count Negative Numbers in a Sorted Matrix                            |
 | 20261129       | (Easy)     | 1356. Sort Integers by Bit Count                                           |
 | 20261130       | (Easy)     | 1360. Number of Days Between Two Dates                                     |
+| 20261201       | (Easy)     | 1365. How Many Numbers Are Smaller Than the Current Number                 |
 
