@@ -322,4 +322,5 @@
 | 20261129       | (Easy)     | 1356. Sort Integers by Bit Count                                           |
 | 20261130       | (Easy)     | 1360. Number of Days Between Two Dates                                     |
 | 20261201       | (Easy)     | 1365. How Many Numbers Are Smaller Than the Current Number                 |
+| 20261202       | (Easy)     | 1370. Increasing Decreasing String                                         |
 
