@@ -323,4 +323,5 @@
 | 20261130       | (Easy)     | 1360. Number of Days Between Two Dates                                     |
 | 20261201       | (Easy)     | 1365. How Many Numbers Are Smaller Than the Current Number                 |
 | 20261202       | (Easy)     | 1370. Increasing Decreasing String                                         |
+| 20261204       | (Easy)     | 1374. Generate a String With Characters That Have Odd Counts               |
 
