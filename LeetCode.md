@@ -325,4 +325,4 @@
 | 20261202       | (Easy)     | 1370. Increasing Decreasing String                                         |
 | 20261204       | (Easy)     | 1374. Generate a String With Characters That Have Odd Counts               |
 | 20261205       | (Easy)     | 1379. Find Node in Cloned Binary Tree Corresponding to Specified Node in Original |
-
+| 20261206       | (Easy)     | 1380. Lucky Numbers in a Matrix                                                   |
