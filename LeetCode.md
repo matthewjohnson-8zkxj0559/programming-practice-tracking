@@ -328,4 +328,5 @@
 | 20261206       | (Easy)     | 1380. Lucky Numbers in a Matrix                                                   |
 | 20261207       | (Easy)     | 1385. Find the Threshholded L1 Distance Between Two Arrays                        |
 | 20261208       | (Easy)     | 1389. Create Target Array in the Given Order                                      |
+| 20261209       | (Easy)     | 1394. Find Lucky Integer in an Array                                              |
 
