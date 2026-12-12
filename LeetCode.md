@@ -330,4 +330,5 @@
 | 20261208       | (Easy)     | 1389. Create Target Array in the Given Order                                      |
 | 20261209       | (Easy)     | 1394. Find Lucky Integer in an Array                                              |
 | 20261210       | (Easy)     | 1399. Count Largest Group                                                         |
+| 20261211       | (Easy)     | 1403. Minimum Subsequence in Non-Increasing Order                                 |
 
