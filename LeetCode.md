@@ -331,4 +331,5 @@
 | 20261209       | (Easy)     | 1394. Find Lucky Integer in an Array                                              |
 | 20261210       | (Easy)     | 1399. Count Largest Group                                                         |
 | 20261211       | (Easy)     | 1403. Minimum Subsequence in Non-Increasing Order                                 |
+| 20261212       | (Easy)     | 1408. String Matching in an Array                                                 |
 
