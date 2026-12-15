@@ -332,4 +332,4 @@
 | 20261210       | (Easy)     | 1399. Count Largest Group                                                         |
 | 20261211       | (Easy)     | 1403. Minimum Subsequence in Non-Increasing Order                                 |
 | 20261212       | (Easy)     | 1408. String Matching in an Array                                                 |
-
+| 20261214       | (Easy)     | 1413. Minimum Value to get Positive Step by Step Sum                              |
