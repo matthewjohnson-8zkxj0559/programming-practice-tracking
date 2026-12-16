@@ -333,3 +333,4 @@
 | 20261211       | (Easy)     | 1403. Minimum Subsequence in Non-Increasing Order                                 |
 | 20261212       | (Easy)     | 1408. String Matching in an Array                                                 |
 | 20261214       | (Easy)     | 1413. Minimum Value to get Positive Step by Step Sum                              |
+| 20261215       | (Easy)     | 1417. Construct String with Alternation Between Lower Case Letters and Digits     |
