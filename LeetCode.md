@@ -334,3 +334,5 @@
 | 20261212       | (Easy)     | 1408. String Matching in an Array                                                 |
 | 20261214       | (Easy)     | 1413. Minimum Value to get Positive Step by Step Sum                              |
 | 20261215       | (Easy)     | 1417. Construct String with Alternation Between Lower Case Letters and Digits     |
+| 20261216       | (Easy)     | 1422. Maximum Score After Splitting a String                                      |
+
