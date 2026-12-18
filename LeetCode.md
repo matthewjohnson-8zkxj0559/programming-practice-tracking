@@ -335,4 +335,5 @@
 | 20261214       | (Easy)     | 1413. Minimum Value to get Positive Step by Step Sum                              |
 | 20261215       | (Easy)     | 1417. Construct String with Alternation Between Lower Case Letters and Digits     |
 | 20261216       | (Easy)     | 1422. Maximum Score After Splitting a String                                      |
+| 20261217       | (Easy)     | 1431. Kids With the Greatest Number of Candies                                    |
 
