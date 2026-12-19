@@ -336,4 +336,5 @@
 | 20261215       | (Easy)     | 1417. Construct String with Alternation Between Lower Case Letters and Digits     |
 | 20261216       | (Easy)     | 1422. Maximum Score After Splitting a String                                      |
 | 20261217       | (Easy)     | 1431. Kids With the Greatest Number of Candies                                    |
+| 20261218       | (Easy)     | 1436. Destination City                                                            |
 
