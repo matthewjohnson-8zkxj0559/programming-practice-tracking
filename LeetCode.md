@@ -338,4 +338,5 @@
 | 20261217       | (Easy)     | 1431. Kids With the Greatest Number of Candies                                    |
 | 20261218       | (Easy)     | 1436. Destination City                                                            |
 | 20261219       | (Easy)     | 1437. Validate Minimum Binary Gap                                                 |
+| 20261220       | (Easy)     | 1446. Consecutive Characters                                                      |
 
