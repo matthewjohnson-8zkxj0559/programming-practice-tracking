@@ -339,4 +339,5 @@
 | 20261218       | (Easy)     | 1436. Destination City                                                            |
 | 20261219       | (Easy)     | 1437. Validate Minimum Binary Gap                                                 |
 | 20261220       | (Easy)     | 1446. Consecutive Characters                                                      |
+| 20261221       | (Easy)     | 1450. Number of Students Doing Homework at a Given Time                           |
 
