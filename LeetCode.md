@@ -341,4 +341,5 @@
 | 20261220       | (Easy)     | 1446. Consecutive Characters                                                      |
 | 20261221       | (Easy)     | 1450. Number of Students Doing Homework at a Given Time                           |
 | 20261222       | (Easy)     | 1455. Check if a Word Occurs as a Prefix of any Word in a Sentence                |
+| 20261223       | (Easy)     | 1460. Array Values Equivalence as Lists                                           |
 
