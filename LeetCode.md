@@ -344,4 +344,5 @@
 | 20261223       | (Easy)     | 1460. Array Values Equivalence as Lists                                           |
 | 20261224       | (Easy)     | 1464. Maximum Product of Two Elements of an Array                                 |
 | 20261227       | (Easy)     | 1470. Shuffle the Array                                                           |
+| 20261228       | (Easy)     | 1475. Final Prices Given Special Discount Rule                                    |
 
