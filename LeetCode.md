@@ -343,4 +343,5 @@
 | 20261222       | (Easy)     | 1455. Check if a Word Occurs as a Prefix of any Word in a Sentence                |
 | 20261223       | (Easy)     | 1460. Array Values Equivalence as Lists                                           |
 | 20261224       | (Easy)     | 1464. Maximum Product of Two Elements of an Array                                 |
+| 20261227       | (Easy)     | 1470. Shuffle the Array                                                           |
 
