@@ -347,4 +347,5 @@
 | 20261228       | (Easy)     | 1475. Final Prices Given Special Discount Rule                                    |
 | 20261229       | (Easy)     | 1480. Running Sum of 1D Array                                                     |
 | 20261230       | (Easy)     | 1486. XOR Operation in an Array                                                   |
+| 20270101       | (Easy)     | 1491. Average Value Excluding the Min and Max Values                              |
 
